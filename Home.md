@@ -10,6 +10,6 @@ Since then I spent some time to program small games in BASIC. Below you will fin
 My biggest reward would be, if one of you get inspired for own projects by my work.
 
 * [Boing'n'Pop!](https://github.com/grimm-git/Boing-n-Pop/wiki/boing%E2%80%90n%E2%80%90pop)
-* PanzerDuell
+* [PanzerDuell](https://github.com/grimm-git/panzerduell/wiki/panzerduell)
 * Fort Micromite
 * Air Rescue
