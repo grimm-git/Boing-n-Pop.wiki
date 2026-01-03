@@ -28,4 +28,11 @@ The goal of the game is to beat the opponent in combat exercises. You are drivin
 ### [Fort Micromite](https://github.com/grimm-git/fortmicromite/wiki/fort_micromite)
 This game was inspired by the old classic 'Fort Apocalypse' from the C64 or Atari. It has been redeveloped from scratch including graphics, sound effects and game mechanics.
 
+The goal of the game is to enter the base of Dr.Evil with your helicopter and destroy the base by blowing up the reactor which is deeply buried in the mountain. While you fight against automatic defense robots, lasers and try to maneuver through the cave labyrinth, rescue the workers who were held hostage to work for Dr. Evil.
+
+- [source code in Git repository](https://github.com/grimm-git/FortMicromite)
+
 ### [Air Rescue](https://github.com/grimm-git/airrescue/wiki/airrescue)
+
+
+- [source code in Git repository](https://github.com/grimm-git/AirRescue)
