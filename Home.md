@@ -17,6 +17,8 @@ The aim of the game is to collect as many fruit as possible before the last ball
 ### [PanzerDuell](https://github.com/grimm-git/panzerduell/wiki/panzerduell)
 PanzerDuell is a multiplayer game for one to four players and can be played with keyboard and/or Nunchuks.
 
+The goal of the game is to beat the opponent in combat exercises. You are driving a tank and have to fight your opponents' one. If your tank gets hit, you can send in the mechanics to repair it and continue the battle. When your repair kits are used-up the battle is over, at least for you.
+
 - [source code in Git repository](https://github.com/grimm-git/Panzerduell)
 
 * [Fort Micromite](https://github.com/grimm-git/fortmicromite/wiki/fort_micromite)
