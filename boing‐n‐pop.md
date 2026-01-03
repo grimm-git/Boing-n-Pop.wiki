@@ -2,7 +2,7 @@
 
 Boing'n'Pop! is a funny retro game in the style of C64/Amiga games and it was written in [MMBasic](https://mmbasic.com/) for the Color Maximite 2 (CMM2). The Colour Maximite 2 is a small self contained computer inspired by the home computers of the early 80's such as the Tandy TRS-80, Commodore 64 and Apple II. (https://geoffg.net/maximite.html)
 
-<img width="1920" height="1080" alt="BnP_Title" src="https://github.com/user-attachments/assets/11d44d30-a20e-4aa7-90e6-a42212119a68" />
+<img width="640" height="480" alt="BnP_Title" src="https://github.com/user-attachments/assets/11d44d30-a20e-4aa7-90e6-a42212119a68" />
 
 The game can be played solor or with a friend in semi-coope mode.
 <img width="1920" height="1080" alt="BnP_Settings" src="https://github.com/user-attachments/assets/d52eaa31-4e9e-4aa5-8899-7be569871d2d" />
