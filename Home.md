@@ -26,6 +26,8 @@ The goal of the game is to beat the opponent in combat exercises. You are drivin
 - [source code in Git repository](https://github.com/grimm-git/Panzerduell)
 
 ### [Fort Micromite](https://github.com/grimm-git/fortmicromite/wiki/fort_micromite)
+<img width="240" alt="FortMicromite Gameplay" src="https://github.com/user-attachments/assets/63deb875-70d8-4eac-b722-7eae66c82140" />
+
 This game was inspired by the old classic 'Fort Apocalypse' from the C64 or Atari. It has been redeveloped from scratch including graphics, sound effects and game mechanics.
 
 The goal of the game is to enter the base of Dr.Evil with your helicopter and destroy the base by blowing up the reactor which is deeply buried in the mountain. While you fight against automatic defense robots, lasers and try to maneuver through the cave labyrinth, rescue the workers who were held hostage to work for Dr. Evil.
