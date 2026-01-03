@@ -5,7 +5,7 @@ Boing'n'Pop! is a funny retro game in the style of C64/Amiga games and it was wr
 <img width="640" height="480" alt="BnP_Title" src="https://github.com/user-attachments/assets/11d44d30-a20e-4aa7-90e6-a42212119a68" />
 
 The game can be played solor or with a friend in semi-coope mode.
-<img width="1920" height="1080" alt="BnP_Settings" src="https://github.com/user-attachments/assets/d52eaa31-4e9e-4aa5-8899-7be569871d2d" />
+<img alt="BnP_Settings" src="https://github.com/user-attachments/assets/d52eaa31-4e9e-4aa5-8899-7be569871d2d" />
 <img width="1920" height="1080" alt="BnP_Player" src="https://github.com/user-attachments/assets/de6ad549-5f89-4e2d-b1a9-eadaab15783f" />
 
 And here are some pictures from the game play:
