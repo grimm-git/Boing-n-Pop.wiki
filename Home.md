@@ -36,5 +36,6 @@ The goal of the game is to enter the base of Dr.Evil with your helicopter and de
 
 ### [Air Rescue](https://github.com/grimm-git/airrescue/wiki/airrescue)
 
+This game was inspired by the old classic 'Choplifter' from the C64 or Atari.
 
 - [source code in Git repository](https://github.com/grimm-git/AirRescue)
