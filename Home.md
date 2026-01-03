@@ -35,6 +35,7 @@ The goal of the game is to enter the base of Dr.Evil with your helicopter and de
 - [source code in Git repository](https://github.com/grimm-git/FortMicromite)
 
 ### [Air Rescue](https://github.com/grimm-git/airrescue/wiki/airrescue)
+<img width="240" alt="AirRescue Gameplay" src="https://github.com/user-attachments/assets/3bda245e-9b2a-4101-bd6e-a7996b251196" />
 
 This game was inspired by the old classic 'Choplifter' from the C64 or Atari. The goal of the game is to rescue people from an hostile environment. The enemy will try everything to stop you. But be careful in combat not to kill your people with friendly fire.
 
