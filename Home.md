@@ -17,6 +17,8 @@ The aim of the game is to collect as many fruit as possible before the last ball
 - [source code in Git repository](https://github.com/grimm-git/Boing-n-Pop)
 
 ### [PanzerDuell](https://github.com/grimm-git/panzerduell/wiki/panzerduell)
+<img width=240" alt="PanzerDuell Gameplay" src="https://github.com/user-attachments/assets/89fa7c1d-7858-41c0-8444-7a7837e54914" />
+
 PanzerDuell is a multiplayer game for one to four players and can be played with keyboard and/or Nunchuks.
 
 The goal of the game is to beat the opponent in combat exercises. You are driving a tank and have to fight your opponents' one. If your tank gets hit, you can send in the mechanics to repair it and continue the battle. When your repair kits are used-up the battle is over, at least for you.
