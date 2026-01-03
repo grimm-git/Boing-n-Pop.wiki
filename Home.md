@@ -10,8 +10,9 @@ Since then I spent some time to program small games in BASIC. Below you will fin
 My biggest reward would be, if one of you get inspired for own projects by my work.
 
 ### [Boing'n'Pop!](https://github.com/grimm-git/Boing-n-Pop/wiki/boing%E2%80%90n%E2%80%90pop)
-A funny game for one or two players, where you have to collect fruits only with the control of your hand motion skills.
-- ([source code](https://github.com/grimm-git/Boing-n-Pop))
+The aim of the game is to collect as many fruit as possible before the last ball is lost. To do this you push a ball with a racket, which os controlled by the motion of a Nunchuk, in the right direction. If you play with a partner everyone is collecting on their own account, but the ball can only be kept in the game together. 
+
+- [source code in Git repository](https://github.com/grimm-git/Boing-n-Pop)
 
 * [PanzerDuell](https://github.com/grimm-git/panzerduell/wiki/panzerduell)
 * [Fort Micromite](https://github.com/grimm-git/fortmicromite/wiki/fort_micromite)
