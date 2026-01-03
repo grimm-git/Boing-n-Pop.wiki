@@ -14,6 +14,10 @@ The aim of the game is to collect as many fruit as possible before the last ball
 
 - [source code in Git repository](https://github.com/grimm-git/Boing-n-Pop)
 
-* [PanzerDuell](https://github.com/grimm-git/panzerduell/wiki/panzerduell)
+### [PanzerDuell](https://github.com/grimm-git/panzerduell/wiki/panzerduell)
+PanzerDuell is a multiplayer game for one to four players and can be played with keyboard and/or Nunchuks.
+
+- [source code in Git repository](https://github.com/grimm-git/Panzerduell)
+
 * [Fort Micromite](https://github.com/grimm-git/fortmicromite/wiki/fort_micromite)
 * [Air Rescue](https://github.com/grimm-git/airrescue/wiki/airrescue)
