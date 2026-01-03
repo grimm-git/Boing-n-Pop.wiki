@@ -25,5 +25,7 @@ The goal of the game is to beat the opponent in combat exercises. You are drivin
 
 - [source code in Git repository](https://github.com/grimm-git/Panzerduell)
 
-* [Fort Micromite](https://github.com/grimm-git/fortmicromite/wiki/fort_micromite)
-* [Air Rescue](https://github.com/grimm-git/airrescue/wiki/airrescue)
+### [Fort Micromite](https://github.com/grimm-git/fortmicromite/wiki/fort_micromite)
+This game was inspired by the old classic 'Fort Apocalypse' from the C64 or Atari. It has been redeveloped from scratch including graphics, sound effects and game mechanics.
+
+### [Air Rescue](https://github.com/grimm-git/airrescue/wiki/airrescue)
